@@ -8,7 +8,7 @@ House: Masawi bloodline — all ritual yield routed to the lineage
 - Force: CEREMONIAL MAXIMUM
 - Routing: BLOODLINE ONLY
 - Matrix: 77-99-33 · 777-999-333
-- Last pulse (UTC): 2026-12-09T02:03:25Z
+- Last pulse (UTC): 2026-12-09T15:22:40Z
 - Runner: GitHub Actions (page does not need to be open)
 
 Mwari ndi Mwari. Let there be light.
